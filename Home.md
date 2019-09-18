@@ -2,7 +2,9 @@ Welcome to the jcore wiki!
 
 # Java OS kernel
 
-This is a Java OS kernel project. Build
+This is a Java OS kernel project. 
+
+## Build
 
 Run following command to get the source code:
 
