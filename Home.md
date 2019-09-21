@@ -2,7 +2,7 @@ Welcome to the jcore wiki!
 
 # Java OS kernel
 
-This is a Java OS [microkernel](https://en.wikipedia.org/wiki/Microkernel) project. 
+This is a Java OS [microkernel](https://en.wikipedia.org/wiki/Microkernel) project. It is written in [Assembly](https://en.wikipedia.org/wiki/Assembly_language), [C](https://en.wikipedia.org/wiki/C_(programming_language)) and [Java](https://en.wikipedia.org/wiki/Java_(programming_language)). 
 
 ## Build
 
