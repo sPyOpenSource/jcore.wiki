@@ -10,4 +10,4 @@ Run following command to get the source code:
 
 `git clone git://s55969da3.adsl.online.nl/jx/jcore.git --recursive`
 
-This is a [NetBeans](https://netbeans.org/) project. It requires java bytecode [compiler](https://github.com/sPyOpenSource/compiler).
+This is a [NetBeans](https://netbeans.org/) project. It requires [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) bytecode [compiler](https://github.com/sPyOpenSource/compiler).
