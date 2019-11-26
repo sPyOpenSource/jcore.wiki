@@ -1,7 +1,7 @@
 This is both an operating system completely written in [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) and a run-time system for Java applications.
 It achieve a good performance, and still benefit from the modern software-technology of this object-oriented, type-safe language. It is no longer build on [MMU](https://en.wikipedia.org/wiki/Memory_management_unit) protection but on type safety.
 
-It is based on a small [microkernel](https://en.wikipedia.org/wiki/Microkernel) which is responsible for system initialization, CUP context switching, and low-level protection-domain management. The Java code is organized in components, which are loaded into domains, verified, and translated to native code. Domains can be completely isolated from each other.
+It is based on a small [microkernel](https://en.wikipedia.org/wiki/Microkernel) which is responsible for system initialization, [CPU](https://en.wikipedia.org/wiki/Central_processing_unit) context switching, and low-level protection-domain management. The Java code is organized in components, which are loaded into domains, verified, and translated to native code. Domains can be completely isolated from each other.
 The architecture allows a wide range of system configurations, from fast and monolithic to very flexible, but slower configurations.
 
 In a monolithic configuration it achieves between about 40% and 100% [Linux](https://en.wikipedia.org/wiki/Linux) performance in the 1ste system benchmark and about 80% in the [NFS](https://en.wikipedia.org/wiki/Network_File_System) benchmark.
