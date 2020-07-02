@@ -25,3 +25,7 @@ Run following command to compile:
 Run following command to clean the old build:
 
 `make clean`
+
+## Contribute
+
+Join us on: [Slack](http://spyopensource.slack.com)
