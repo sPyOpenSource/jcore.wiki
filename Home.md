@@ -10,6 +10,18 @@ In a monolithic configuration it achieves between about 40% and 100% [Linux](htt
 
 This is a Java OS [microkernel](https://en.wikipedia.org/wiki/Microkernel) project. It is written in [Assembly](https://en.wikipedia.org/wiki/Assembly_language), [C](https://en.wikipedia.org/wiki/C_(programming_language)) and [Java](https://en.wikipedia.org/wiki/Java_(programming_language)). It is implemented as an extended [Java virtual machine](https://en.wikipedia.org/wiki/Java_virtual_machine), adding support to the Java system for necessary features such as protection domains and hardware access, along with a number of components that provide kernel facilities to applications running on the computer. 
 
+## Architecture design
+
+Microkernel with virtual machines OS's
+
+## Interface design
+
+GUI and ssh command-line interface
+
+## Procedural design
+
+The OS's are running on the virtual machine. The user has the GUI or ssh command-line interface.
+
 ## Build
 
 Run following command to get the source code:
