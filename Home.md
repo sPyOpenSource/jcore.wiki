@@ -41,3 +41,4 @@ Run following command to clean the old build:
 ## Contribute
 
 Join us on: [Slack](http://spyopensource.slack.com)
+Git Server: [click here](http://s55969da3.adsl.online.nl/git/index.html#item/40)
