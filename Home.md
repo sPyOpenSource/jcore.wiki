@@ -21,3 +21,7 @@ GUI and ssh command-line interface
 ## Procedural design
 
 The OS's are running on the virtual machine. The user has the GUI or ssh command-line interface.
+
+# Existing OS's
+
+Linux, MacOS and Windows, other minor OS's. Linux is for programmer, MacOS is for designer, Windows is for average users. Linux is an opensource OS.
