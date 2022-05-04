@@ -8,7 +8,7 @@ of advantages. The robustness of the system is improved because many kinds of pr
 errors can be detected at an early stage in the development by using the type system. An improved 
 robustness has a positive effect on the security and reliability of the system, although additional 
 mechanisms are needed to maintain a secure state. The type-safe instruction set is a very fine-grained protection mechanism that allows to create fine-grained protection domains and enables 
-an incremental extensibility of the system. The JX architecture contains a communication mechanism that can be used for highly-efficient but unprotected communication inside a protection 
+an incremental extensibility of the system. The JX [architecture](https://en.wikipedia.org/wiki/Software_architecture) contains a communication mechanism that can be used for highly-efficient but unprotected communication inside a protection 
 domain and for slower communication across protection boundaries. Because the programmer 
 can use the same abstraction for intra-domain and inter-domain communication program module 
 boundaries become independent from protection-domain boundaries and the system can be configured according to its intended use on a scale that is bounded by the two extremes of placing 
