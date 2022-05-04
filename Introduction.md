@@ -51,7 +51,7 @@ Service components are accessed via a interface components. The interface compon
 interfaces and classes that are necessary to communicate with the service.
 
 
-# Legal Issues
+# Legal issues
 
 The Java runtime environment of JX is a clean-room implementation of the JVM specification. We
 have not obtained a Java license from Sun and therefore the system can not be called a
