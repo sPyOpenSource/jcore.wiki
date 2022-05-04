@@ -53,7 +53,7 @@ interfaces and classes that are necessary to communicate with the service.
 
 # Legal issues
 
-The Java runtime environment of JX is a clean-room implementation of the JVM specification. We
+The Java runtime environment of JX is a clean-room implementation of the [JVM](https://en.wikipedia.org/wiki/Java_virtual_machine) specification. We
 have not obtained a Java license from Sun and therefore the system can not be called a
 Java system.
 The JX source code is released under the GPL with an exception statement. The exception allows
