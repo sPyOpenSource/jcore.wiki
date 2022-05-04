@@ -24,13 +24,13 @@ that is available on the host but also restricting access to resources.
 
 # JX design objectives
 
-1. Support system-level programming at a high abstraction level without excessive performance loss
+* Support system-level programming at a high abstraction level without excessive performance loss
 
-2. Support static OS configuration for systems with dedicated purpose, such as appliances
+* Support static OS configuration for systems with dedicated purpose, such as appliances
 
-3. Support dynamic OS extension for general-purpose systems
+* Support dynamic OS extension for general-purpose systems
 
-4. Support the secure execution of untrusted mobile code and allow this code to implement functionality that usually is considered "system-level", such as file systems, network protocols or network file systems
+* Support the secure execution of untrusted mobile code and allow this code to implement functionality that usually is considered "system-level", such as file systems, network protocols or network file systems
 
 
 # Implementation
