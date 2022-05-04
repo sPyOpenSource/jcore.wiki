@@ -58,15 +58,4 @@ have not obtained a Java license from Sun and therefore the system can not be ca
 Java system.
 The JX source code is released under the GPL with an exception statement. The exception allows
 you to use JX together with closed-source code as long as you only use the provided interface
-components.
-(see also http://www.gnu.org/licenses/gpl-faq.html)
-
-
-# Availability
-
-The JX source code is available from
-http://jxos.org/Download
- and 
-http://www4.informatik.uni-erlangen.de/Projects/JX/Download
-
-The source tree contains a file INSTALL with detailed installation instructions.
+components. (see also http://www.gnu.org/licenses/gpl-faq.html)
