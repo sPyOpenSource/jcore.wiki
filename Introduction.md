@@ -35,7 +35,7 @@ that is available on the host but also restricting access to resources.
 4. Support the secure execution of untrusted mobile code and allow this code to implement functionality that usually is considered "system-level", such as file systems, network protocols or network file systems
 
 
-# IMPLEMENTATION
+# Implementation
 
 JX was implemented using the Java bytecode as its type-safe instruction set. When this project 
 started in 1997 the Java bytecode was the only type-safe instruction set that was in widespread 
@@ -51,7 +51,7 @@ Service components are accessed via a interface components. The interface compon
 interfaces and classes that are necessary to communicate with the service.
 
 
-# LEGAL ISSUES
+# Legal Issues
 
 The Java runtime environment of JX is a clean-room implementation of the JVM specification. We
 have not obtained a Java license from Sun and therefore the system can not be called a
@@ -62,7 +62,7 @@ components.
 (see also http://www.gnu.org/licenses/gpl-faq.html)
 
 
-# AVAILABILITY
+# Availability
 
 The JX source code is available from
 http://jxos.org/Download
