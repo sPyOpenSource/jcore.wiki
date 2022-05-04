@@ -45,7 +45,7 @@ provided in Java bytecode form. Each component is classified as either an interf
 service component, or a library component. The library component is a typical class library, which
 contains data structures and algorithms that are used by other components. The service component
 implements a specific system service, such as a file system, a window manager, or a device driver.
-Service components are accessed via a interface components. The interface components contain all 
+Service components are accessed via an interface components. The interface components contain all 
 interfaces and classes that are necessary to communicate with the service.
 
 
