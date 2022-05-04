@@ -17,7 +17,7 @@ boundaries become independent from protection-domain boundaries and the system c
 each module in its own protection domain or placing all modules in the same domain. System that 
 are dedicated to a very specific task, such as file-server appliances, benefit from the performance 
 advantages of running all code in the same protection domain, while a platform that allows to run 
-untrusted code, such as an agent execution platform, benefits from the ability to spawn fine-grained protection domains. A system that runs untrusted and potentially malicious code must be 
+untrusted code, such as an agent execution platform, benefits from the ability to spawn fine-grained protection domains. A system that runs untrusted and potentially [malicious code](https://en.wikipedia.org/wiki/Malware) must be 
 able to completely isolate this code. This does not only include restricting access to information 
 that is available on the host but also restricting access to resources.
 
