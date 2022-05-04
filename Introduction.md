@@ -40,6 +40,7 @@ started in 1997 the Java bytecode was the only type-safe instruction set that wa
 use. This was an important point because all JX applications must be available in the type-safe 
 instruction set. In the current JX system this means that applications must be provided as Java 
 class files, but they must not necessarily be written in Java. 
+
 The code consists of the microkernel that contains a Java runtime environment and several components
 provided in Java bytecode form. Each component is classified as either an interface component, a 
 service component, or a library component. The library component is a typical class library, which
