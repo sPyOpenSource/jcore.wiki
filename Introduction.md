@@ -24,7 +24,7 @@ able to completely isolate this code. This does not only include restricting acc
 that is available on the host but also restricting access to resources.
 
 
-# JX architecture is designed with the following objectives:
+# JX is designed with following objectives:
 
 1. Support system-level programming at a high abstraction level without excessive performance loss
 
