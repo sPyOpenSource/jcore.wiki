@@ -7,19 +7,15 @@ Using a type-safe instruction set instead of the traditional address-based prote
 of advantages. The robustness of the system is improved because many kinds of programming 
 errors can be detected at an early stage in the development by using the type system. An improved 
 robustness has a positive effect on the security and reliability of the system, although additional 
-mechanisms are needed to maintain a secure state. The type-safe instruction set is a very fine-
-grained protection mechanism that allows to create fine-grained protection domains and enables 
-an incremental extensibility of the system. The JX architecture contains a communication mecha-
-nism that can be used for highly-efficient but unprotected communication inside a protection 
+mechanisms are needed to maintain a secure state. The type-safe instruction set is a very fine-grained protection mechanism that allows to create fine-grained protection domains and enables 
+an incremental extensibility of the system. The JX architecture contains a communication mechanism that can be used for highly-efficient but unprotected communication inside a protection 
 domain and for slower communication across protection boundaries. Because the programmer 
 can use the same abstraction for intra-domain and inter-domain communication program module 
-boundaries become independent from protection-domain boundaries and the system can be con-
-figured according to its intended use on a scale that is bounded by the two extremes of placing 
+boundaries become independent from protection-domain boundaries and the system can be configured according to its intended use on a scale that is bounded by the two extremes of placing 
 each module in its own protection domain or placing all modules in the same domain. System that 
 are dedicated to a very specific task, such as file-server appliances, benefit from the performance 
 advantages of running all code in the same protection domain, while a platform that allows to run 
-untrusted code, such as an agent execution platform, benefits from the ability to spawn fine-
-grained protection domains. A system that runs untrusted and potentially malicious code must be 
+untrusted code, such as an agent execution platform, benefits from the ability to spawn fine-grained protection domains. A system that runs untrusted and potentially malicious code must be 
 able to completely isolate this code. This does not only include restricting access to information 
 that is available on the host but also restricting access to resources.
 
