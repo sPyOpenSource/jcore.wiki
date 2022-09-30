@@ -1,4 +1,4 @@
-[JX](http://www4.cs.fau.de/Projects/JX/index.html) is the original project. It is an operating system that is structured from the ground up to use a [type-safe](https://en.wikipedia.org/wiki/Type_safety) instruction set as 
+[JX](http://www4.cs.fau.de/Projects/JX/index.html) is the original project. And it is an operating system that is structured from the ground up to use a [type-safe](https://en.wikipedia.org/wiki/Type_safety) instruction set as 
 its sole protection mechanism. In a type-safe instruction set instructions (operations) are applied 
 to typed operands that refer to typed data entities. There are strict rules that describe what types of 
 operands can refer to what types of data entities and what operations can be applied to them.
