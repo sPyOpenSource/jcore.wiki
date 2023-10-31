@@ -16,7 +16,7 @@ Microkernel with virtual machines OS's
 
 ## Interface design
 
-GUI and ssh command-line interface
+GUI and ssh remote command-line interface
 
 ## Procedural design
 
