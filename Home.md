@@ -20,7 +20,7 @@ GUI and ssh remote command-line interface
 
 ## Procedural design
 
-The OS's are running on the virtual machine. The user has the GUI or ssh command-line interface.
+The OS's are running on the virtual machine. The users have the GUI and/or ssh remote command-line interface.
 
 # Existing OS's
 
