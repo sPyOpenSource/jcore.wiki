@@ -12,11 +12,11 @@ This is a Java OS [microkernel](https://en.wikipedia.org/wiki/Microkernel) proje
 
 ## Architecture design
 
-Microkernel with virtual machines OS's
+It runs on a Microkernel, then runs the virtual machines above the OS.
 
 ## Interface design
 
-GUI and ssh remote command-line interface
+GUI and ssh remote command-line interface.
 
 ## Procedural design
 
