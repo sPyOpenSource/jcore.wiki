@@ -24,7 +24,7 @@ untrusted code, such as an agent execution platform, benefits from the ability t
 able to completely isolate this code. This does not only include restricting access to information 
 that is available on the host but also restricting access to resources.
 
-## JX design
+## Design
 
 * Support system-level programming at a high abstraction level without excessive performance loss
 
