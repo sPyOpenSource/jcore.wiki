@@ -1,10 +1,10 @@
-## Project
+# JX Project
 [JX](http://www4.cs.fau.de/Projects/JX/index.html) is the original project. And it is an operating system that is structured from the ground up to use a [type-safe](https://en.wikipedia.org/wiki/Type_safety) instruction set as 
 its sole protection mechanism. In a type-safe instruction set instructions (operations) are applied 
 to typed operands that refer to typed data entities. There are strict rules that describe what types of 
 operands can refer to what types of data entities and what operations can be applied to them.
 
-## Advandages
+## Advantages
 Using a type-safe instruction set instead of the traditional address-based protection has a number 
 of advantages. The robustness of the system is improved because many kinds of programming 
 errors can be detected at an early stage in the development by using the type system. An improved 
@@ -24,7 +24,7 @@ untrusted code, such as an agent execution platform, benefits from the ability t
 able to completely isolate this code. This does not only include restricting access to information 
 that is available on the host but also restricting access to resources.
 
-# JX design
+## JX design
 
 * Support system-level programming at a high abstraction level without excessive performance loss
 
@@ -34,7 +34,7 @@ that is available on the host but also restricting access to resources.
 
 * Support the secure execution of untrusted mobile code and allow this code to implement functionality that usually is considered "system-level", such as file systems, network protocols or network file systems
 
-# Implementation
+## Implementation
 
 JX was implemented using the Java bytecode as its type-safe instruction set. When this project 
 started in 1997 the Java bytecode was the only type-safe instruction set that was in widespread 
