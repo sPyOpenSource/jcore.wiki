@@ -24,7 +24,7 @@ untrusted code, such as an agent execution platform, benefits from the ability t
 able to completely isolate this code. This does not only include restricting access to information 
 that is available on the host but also restricting access to resources.
 
-# JX design objectives
+# JX design
 
 * Support system-level programming at a high abstraction level without excessive performance loss
 
@@ -33,7 +33,6 @@ that is available on the host but also restricting access to resources.
 * Support dynamic OS extension for general-purpose systems
 
 * Support the secure execution of untrusted mobile code and allow this code to implement functionality that usually is considered "system-level", such as file systems, network protocols or network file systems
-
 
 # Implementation
 
@@ -50,7 +49,6 @@ contains data structures and algorithms that are used by other components. The s
 implements a specific system service, such as a file system, a window manager, or a device driver.
 Service components are accessed via an interface components. The interface components contain all 
 interfaces and classes that are necessary to communicate with the service.
-
 
 # Legal issues
 
