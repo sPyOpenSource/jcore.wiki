@@ -1,8 +1,10 @@
+## Project
 [JX](http://www4.cs.fau.de/Projects/JX/index.html) is the original project. And it is an operating system that is structured from the ground up to use a [type-safe](https://en.wikipedia.org/wiki/Type_safety) instruction set as 
 its sole protection mechanism. In a type-safe instruction set instructions (operations) are applied 
 to typed operands that refer to typed data entities. There are strict rules that describe what types of 
 operands can refer to what types of data entities and what operations can be applied to them.
 
+## Advandages
 Using a type-safe instruction set instead of the traditional address-based protection has a number 
 of advantages. The robustness of the system is improved because many kinds of programming 
 errors can be detected at an early stage in the development by using the type system. An improved 
@@ -10,6 +12,7 @@ robustness has a positive effect on the security and reliability of the system, 
 mechanisms are needed to maintain a secure state. The type-safe instruction set is a very fine-grained protection mechanism that allows to create fine-grained protection domains and enables 
 an incremental extensibility of the system. 
 
+## Domains
 The JX [architecture](https://en.wikipedia.org/wiki/Software_architecture) contains a communication mechanism that can be used for highly-efficient but unprotected communication inside a protection 
 domain and for slower communication across protection boundaries. Because the programmer 
 can use the same abstraction for intra-domain and inter-domain communication program module 
@@ -20,7 +23,6 @@ advantages of running all code in the same protection domain, while a platform t
 untrusted code, such as an agent execution platform, benefits from the ability to spawn fine-grained protection domains. A system that runs untrusted and potentially [malicious code](https://en.wikipedia.org/wiki/Malware) must be 
 able to completely isolate this code. This does not only include restricting access to information 
 that is available on the host but also restricting access to resources.
-
 
 # JX design objectives
 
