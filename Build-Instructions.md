@@ -16,4 +16,4 @@ Run following command to clean the old build:
 
 # Contribute
 
-Join us on: [Slack](https://app.slack.com/client/T015T8FP3NZ/C015DUJSA95) or [Git Server](http://s55969da3.adsl.online.nl/git/index.html#item/40)
+Join us on: [Discord](https://discord.gg/upNgEecg) or [Git Server](http://s55969da3.adsl.online.nl/git/index.html#item/40)
