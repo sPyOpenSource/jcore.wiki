@@ -17,7 +17,9 @@ The JX [architecture](https://en.wikipedia.org/wiki/Software_architecture) conta
 domain and for slower communication across protection boundaries. Because the programmer 
 can use the same abstraction for intra-domain and inter-domain communication program module 
 boundaries become independent from protection-domain boundaries and the system can be configured according to its intended use on a scale that is bounded by the two extremes of placing 
-each module in its own protection domain or placing all modules in the same domain. System that 
+each module in its own protection domain or placing all modules in the same domain. 
+
+System that 
 are dedicated to a very specific task, such as file-server appliances, benefit from the performance 
 advantages of running all code in the same protection domain, while a platform that allows to run 
 untrusted code, such as an agent execution platform, benefits from the ability to spawn fine-grained protection domains. A system that runs untrusted and potentially [malicious code](https://en.wikipedia.org/wiki/Malware) must be 
