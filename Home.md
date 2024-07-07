@@ -12,7 +12,7 @@ This is a Java OS [microkernel](https://en.wikipedia.org/wiki/Microkernel) proje
 
 ## Architecture design
 
-It runs on a Microkernel, then runs the virtual machines above the OS.
+It runs on a Microkernel, then runs the virtual machines with different OS.
 
 ## Interface design
 
