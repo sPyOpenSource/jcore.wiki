@@ -17,7 +17,7 @@ The idea is to run on a Microkernel, then runs the virtual machines on the JavaO
 
 ## Interface design
 
-GUI and ssh remote command-line interface.
+There are two ways to interact with the OS the GUI and the (ssh remote) command-line interface.
 
 ## Procedural design
 
