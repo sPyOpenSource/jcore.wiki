@@ -12,7 +12,8 @@ This is a Java OS [microkernel](https://en.wikipedia.org/wiki/Microkernel) proje
 
 ## Architecture design
 
-It runs on a Microkernel, then runs the virtual machines with different OS.
+The name of the Microkernel is jxcore. A port of the kernel is written in Java. Which is the domain zero.
+The idea is to run on a Microkernel, then runs the virtual machines on the JavaOS.
 
 ## Interface design
 
