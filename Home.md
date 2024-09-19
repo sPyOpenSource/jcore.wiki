@@ -22,7 +22,7 @@ These are the means by which users interact with a computer system. They can be 
 
 ## Procedural design
 
-The OS's are running on the virtual machine. The users have the GUI and/or ssh remote command-line interface.
+The OS's are running on the virtual machine. The users have the GUI and/or ssh remote command-line interface. It is a software emulation of a physical computer. It runs an operating system and applications just like a physical computer, but it is isolated from the underlying hardware.
 
 # Existing OS's
 
