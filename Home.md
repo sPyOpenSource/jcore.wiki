@@ -18,7 +18,7 @@ The idea is to run on a Microkernel, then runs the virtual machines on the JavaO
 
 ## Interface design
 
-There are two ways to interact with the OS the GUI and the (ssh remote) command-line interface.
+These are the means by which users interact with a computer system. They can be graphical (GUI), like the windows and icons on a desktop, or command-line (CLI), where users type commands. We provide two ways of interacting with the OS the GUI and the (ssh remote) command-line interface.
 
 ## Procedural design
 
