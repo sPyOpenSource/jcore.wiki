@@ -16,4 +16,4 @@ Run following command to clean the old build:
 
 # Contribute
 
-Join us on: [Discord](https://discord.gg/upNgEecg) or [Git Server](http://s55969da3.adsl.online.nl/git/index.html#item/40)
+Join us on: [Discord](https://discord.gg/jeBfSkqKN9) or [Git Server](http://s55969da3.adsl.online.nl/git/index.html#item/40)
