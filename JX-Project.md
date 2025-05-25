@@ -5,7 +5,7 @@ to typed operands that refer to typed data entities. There are strict rules that
 operands can refer to what types of data entities and what operations can be applied to them.
 
 ## Advantages
-Using a type-safe instruction set instead of the traditional address-based protection has a number 
+Using a **type-safe** instruction set instead of the traditional address-based protection has a number 
 of advantages. The robustness of the system is improved because many kinds of programming 
 errors can be detected at an early stage in the development by using the type system. An improved 
 robustness has a positive effect on the security and reliability of the system, although additional 
@@ -19,8 +19,7 @@ can use the same abstraction for intra-domain and inter-domain communication pro
 boundaries become independent from protection-domain boundaries and the system can be configured according to its intended use on a scale that is bounded by the two extremes of placing 
 each module in its own protection domain or placing all modules in the same domain. 
 
-System that 
-are dedicated to a very specific task, such as file-server appliances, benefit from the performance 
+System that are dedicated to a very specific task, such as file-server appliances, benefit from the performance 
 advantages of running all code in the same protection domain, while a platform that allows to run 
 untrusted code, such as an agent execution platform, benefits from the ability to spawn fine-grained protection domains. A system that runs untrusted and potentially [malicious code](https://en.wikipedia.org/wiki/Malware) must be 
 able to completely isolate this code. This does not only include restricting access to information 
@@ -54,9 +53,7 @@ interfaces and classes that are necessary to communicate with the service.
 
 # Legal issues
 
-The Java runtime environment of JX is a clean-room implementation of the [JVM](https://en.wikipedia.org/wiki/Java_virtual_machine) specification. We
-have not obtained a Java license from Sun and therefore the system can not be called a
-Java system.
+The Java runtime environment of JX is a clean-room implementation of the [JVM](https://en.wikipedia.org/wiki/Java_virtual_machine) specification. We have not obtained a Java license from Sun and therefore the system can not be called a Java system.
 The JX source code is released under the GPL with an exception statement. The exception allows
 you to use JX together with closed-source code as long as you only use the provided interface
 components. (see also http://www.gnu.org/licenses/gpl-faq.html)
