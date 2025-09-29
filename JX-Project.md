@@ -12,6 +12,16 @@ robustness has a positive effect on the security and reliability of the system, 
 mechanisms are needed to maintain a secure state. The type-safe instruction set is a very fine-grained protection mechanism that allows to create fine-grained protection domains and enables 
 an incremental extensibility of the system. 
 
+Design Advantages:
+
+* Support system-level programming at a high abstraction level without excessive performance loss
+
+* Support static OS configuration for systems with dedicated purpose, such as appliances
+
+* Support dynamic OS extension for general-purpose systems
+
+* Support the secure execution of untrusted mobile code and allow this code to implement functionality that usually is considered "system-level", such as file systems, network protocols or network file systems
+
 ## Domains
 The JX [architecture](https://en.wikipedia.org/wiki/Software_architecture) contains a communication mechanism that can be used for highly-efficient but unprotected communication inside a protection 
 domain and for slower communication across protection boundaries. Because the programmer 
@@ -24,16 +34,6 @@ advantages of running all code in the same protection domain, while a platform t
 untrusted code, such as an agent execution platform, benefits from the ability to spawn fine-grained protection domains. A system that runs untrusted and potentially [malicious code](https://en.wikipedia.org/wiki/Malware) must be 
 able to completely isolate this code. This does not only include restricting access to information 
 that is available on the host but also restricting access to resources.
-
-## Design Advantages
-
-* Support system-level programming at a high abstraction level without excessive performance loss
-
-* Support static OS configuration for systems with dedicated purpose, such as appliances
-
-* Support dynamic OS extension for general-purpose systems
-
-* Support the secure execution of untrusted mobile code and allow this code to implement functionality that usually is considered "system-level", such as file systems, network protocols or network file systems
 
 ## Implementation
 
