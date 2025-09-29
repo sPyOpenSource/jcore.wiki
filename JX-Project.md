@@ -12,7 +12,7 @@ robustness has a positive effect on the security and reliability of the system, 
 mechanisms are needed to maintain a secure state. The type-safe instruction set is a very fine-grained protection mechanism that allows to create fine-grained protection domains and enables 
 an incremental extensibility of the system. 
 
-Design Advantages:
+Advantages by Design:
 
 * Support system-level programming at a high abstraction level without excessive performance loss
 
