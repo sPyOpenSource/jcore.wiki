@@ -1,3 +1,9 @@
+# Existing OS's
+
+[Linux](https://en.wikipedia.org/wiki/Linux), [macOS](https://en.wikipedia.org/wiki/MacOS) and [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows), other minor OS's. Linux is for programmer, MacOS is for designer, Windows is for average users. Linux is an OpenSource OS. JavaOS is for Scientific Researches.
+
+# Novel JavaOS
+
 This is an operating system written in [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) and a run-time system for Java applications.
 It achieve a good performance, and still benefit from the modern software-technology of this object-oriented, type-safe language. It is no longer build on [MMU](https://en.wikipedia.org/wiki/Memory_management_unit) protection but on type safety.
 
@@ -23,7 +29,3 @@ These are the means by which users interact with a computer system. They can be 
 ## Procedural design
 
 The OS's are running on the virtual machine. The users have the GUI and/or ssh remote command-line interface. It is a software emulation of a physical computer. It runs an operating system and applications just like a physical computer, but it is isolated from the underlying hardware.
-
-# Existing OS's
-
-[Linux](https://en.wikipedia.org/wiki/Linux), [macOS](https://en.wikipedia.org/wiki/MacOS) and [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows), other minor OS's. Linux is for programmer, MacOS is for designer, Windows is for average users. Linux is an OpenSource OS. JavaOS is for Scientific Researches.
