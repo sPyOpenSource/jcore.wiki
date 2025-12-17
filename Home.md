@@ -12,7 +12,7 @@ The architecture allows a wide range of system configurations, from fast and mon
 
 In a monolithic configuration it achieves between about 40% and 100% [Linux](https://en.wikipedia.org/wiki/Linux) performance in the 1ste system benchmark and about 80% in the [NFS](https://en.wikipedia.org/wiki/Network_File_System) benchmark.
 
-# Java OS kernel
+# Kernel
 
 This is a Java OS [microkernel](https://en.wikipedia.org/wiki/Microkernel) project. It is written in [Assembly](https://en.wikipedia.org/wiki/Assembly_language), [C](https://en.wikipedia.org/wiki/C_(programming_language)) and [Java](https://en.wikipedia.org/wiki/Java_(programming_language)). It is implemented as an extended [Java virtual machine](https://en.wikipedia.org/wiki/Java_virtual_machine), adding support to the Java system for necessary features such as protection domains and hardware access, along with a number of components that provide kernel facilities to applications running on the computer. 
 
