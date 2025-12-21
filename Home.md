@@ -1,6 +1,6 @@
 # Existing OS's
 
-[Linux](https://en.wikipedia.org/wiki/Linux), [macOS](https://en.wikipedia.org/wiki/MacOS) and [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows), other minor OS's. Linux is for programmer, MacOS is for designer, Windows is for average users. Linux is an OpenSource OS. JavaOS is for Scientific Researches.
+[Linux](https://en.wikipedia.org/wiki/Linux), [macOS](https://en.wikipedia.org/wiki/MacOS) and [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows), other minor OS's. Linux is for programmer, MacOS is for designer, Windows is for average users. Linux is an OpenSource OS. JavaOS is made for Scientific Researches.
 
 # Novel JavaOS
 
