@@ -1,4 +1,4 @@
-# Chapter 5: Scheduler (SchedDesc)
+# Chapter 5: Scheduler
 
 In [Chapter 4: DomainZero (Kernel Root)](04_domainzero), we saw how the core system manager resides in the privileged DomainZero. We also know that we have many active workers, the [Threads (ThreadDesc)](02_thread__threaddesc), spread across many isolated [Domains (DomainDesc)](01_domain__domaindesc).
 
