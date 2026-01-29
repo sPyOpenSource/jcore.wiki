@@ -1,6 +1,6 @@
 # Chapter 2: Thread (ThreadDesc)
 
-In [Chapter 1: Domain (DomainDesc)](01_domain__domaindesc__.md), we established that the **Domain** is the secure container—the isolated apartment building—that holds all the resources (memory, code) for an application.
+In [Chapter 1: Domain (DomainDesc)](01_domain__domaindesc), we established that the **Domain** is the secure container—the isolated apartment building—that holds all the resources (memory, code) for an application.
 
 But an empty apartment, no matter how secure, doesn't do anything. To execute code and perform work, we need active entities inside that container.
 
@@ -14,13 +14,13 @@ If the Domain is the high-level application boundary (the secure sandbox), the T
 
 Think of a Domain as a company. It owns the building and resources. The Threads are the individual employees who perform tasks, read instructions, and use the company's resources.
 
-Every action your application takes—handling a network request, performing a calculation, or waiting for a disk operation—is done by one or more Threads running inside your [Domain (DomainDesc)](01_domain__domaindesc__.md).
+Every action your application takes—handling a network request, performing a calculation, or waiting for a disk operation—is done by one or more Threads running inside your [Domain (DomainDesc)](01_domain__domaindesc).
 
 ### The Thread Descriptor (`ThreadDesc`)
 
 Internally, every Thread is represented by a structure called `ThreadDesc` (Thread Descriptor). This structure holds the complete, instantaneous state of the worker.
 
-When a Thread is running, the CPU is executing its instructions. When the microkernel needs to pause Thread A and start Thread B (a process called [Context Switching](06_context_switching_.md)), it must save everything about Thread A so it can resume exactly where it left off.
+When a Thread is running, the CPU is executing its instructions. When the microkernel needs to pause Thread A and start Thread B (a process called [Context Switching](06_context_switching)), it must save everything about Thread A so it can resume exactly where it left off.
 
 The `ThreadDesc` is where this crucial "save state" data is stored.
 
@@ -121,7 +121,7 @@ void pcb_init(ThreadDesc * thread)
     thread->context[PCB_EFLAGS] = 0x00000212; 
 }
 ```
-If we didn't set the Interrupt Flag (bit 0x200), the [Scheduler (SchedDesc)](05_scheduler__schedc.md) couldn't pause the thread, and it would hog the CPU!
+If we didn't set the Interrupt Flag (bit 0x200), the [Scheduler (SchedDesc)](05_scheduler__schedc) couldn't pause the thread, and it would hog the CPU!
 
 #### 2. Preparing the Stack and Entry Point
 
@@ -160,7 +160,7 @@ ThreadDesc *createThreadInMem(DomainDesc * domain, thread_start_t thread_start, 
 }
 ```
 
-Once this structure is initialized and the state is set to `STATE_RUNNABLE`, the thread is placed on the run queue, waiting for the [Scheduler (SchedDesc)](05_scheduler__scheddesc__.md) to give it CPU time.
+Once this structure is initialized and the state is set to `STATE_RUNNABLE`, the thread is placed on the run queue, waiting for the [Scheduler (SchedDesc)](05_scheduler__scheddesc) to give it CPU time.
 
 ---
 
