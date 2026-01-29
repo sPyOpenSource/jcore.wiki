@@ -1,8 +1,8 @@
 # Chapter 3: Portal / Service (Proxy/DEPDesc)
 
-In [Chapter 1: Domain (DomainDesc)](01_domain__domaindesc__.md), we learned about the **Domain** as a secure, isolated container. In [Chapter 2: Thread (ThreadDesc)](02_thread__threaddesc__.md), we introduced the **Thread**, the active worker inside that container.
+In [Chapter 1: Domain (DomainDesc)](01_domain), we learned about the **Domain** as a secure, isolated container. In [Chapter 2: Thread (ThreadDesc)](02_thread__threaddesc), we introduced the **Thread**, the active worker inside that container.
 
-Now we face a crucial problem: If Domains are perfectly isolated, how does an application running in **Domain A** ask for help or use a system function provided by a powerful Domain like [DomainZero (Kernel Root)](04_domainzero__kernel_root__.md)?
+Now we face a crucial problem: If Domains are perfectly isolated, how does an application running in **Domain A** ask for help or use a system function provided by a powerful Domain like [DomainZero (Kernel Root)](04_domainzero__kernel_root)?
 
 Direct communication is forbidden, as that would break the fundamental security isolation of `jcore`.
 
@@ -27,7 +27,7 @@ When a client uses a `Proxy` (the Portal), the entire call is intercepted by the
 
 ## Use Case: Looking up a Service
 
-Let's say **Domain A** (a user application) needs the system's "Naming Service" (provided by [DomainZero (Kernel Root)](04_domainzero__kernel_root__.md)) to find a resource.
+Let's say **Domain A** (a user application) needs the system's "Naming Service" (provided by [DomainZero (Kernel Root)](04_domainzero__kernel_root)) to find a resource.
 
 Domain A cannot directly access DomainZero's internal memory or functions. Instead, Domain A holds a **Proxy** object that represents that service.
 
@@ -170,9 +170,9 @@ Notice that Domain A and Domain B never communicate directly; all requests and a
 
 The Portal / Service mechanism is `jcore`'s solution for secure, isolated communication (IPC). The **Proxy** (on the client side) initiates the request, which the kernel intercepts. The kernel then uses the **DEPDesc** (Domain Entry Point Descriptor) to manage the service on the server side, ensuring that all data is securely copied rather than shared. This strict control guarantees that security isolation is maintained even while services are being used across Domains.
 
-This system relies fundamentally on a highly privileged component that runs all the core system functions and orchestrates these handoffs. This privileged entity is the focus of our next chapter: [DomainZero (Kernel Root)](04_domainzero__kernel_root__.md).
+This system relies fundamentally on a highly privileged component that runs all the core system functions and orchestrates these handoffs. This privileged entity is the focus of our next chapter: [DomainZero (Kernel Root)](04_domainzero__kernel_root).
 
-[Next Chapter: DomainZero (Kernel Root)](04_domainzero__kernel_root__.md)
+[Next Chapter: DomainZero (Kernel Root)](04_domainzero__kernel_root)
 
 ---
 
