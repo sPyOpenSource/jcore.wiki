@@ -18,7 +18,7 @@ In `jcore`, every piece of user code—from a simple integer field to a complex 
 These descriptors are the foundation of everything the embedded JVM does. They enable crucial operations like:
 
 *   **Memory Allocation:** The kernel uses `ClassDesc` to know exactly how much memory to reserve when you call `new MyObject()`.
-*   **GC Tracing:** The kernel uses `ClassDesc` to identify which parts of an object are pointers to other objects (references) so the [Garbage Collector (GC)](07_garbage_collector__gc__.md) can trace the memory graph accurately.
+*   **GC Tracing:** The kernel uses `ClassDesc` to identify which parts of an object are pointers to other objects (references) so the [Garbage Collector](07_garbage_collector__gc__.md) can trace the memory graph accurately.
 *   **Execution:** The kernel uses `MethodDesc` to know the precise address in memory of the function that needs to run.
 
 ---
