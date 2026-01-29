@@ -163,7 +163,7 @@ However, a Domain is just a container—an apartment building with furniture and
 
 In the next chapter, we will look inside the Domain and explore the active entity responsible for executing code: the Thread.
 
-[Next Chapter: Thread (ThreadDesc)](02_thread__threaddesc__.md)
+[Next Chapter: Thread (ThreadDesc)](02_thread__threaddesc)
 
 ---
 
