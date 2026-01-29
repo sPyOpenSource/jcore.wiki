@@ -1,4 +1,4 @@
-# Chapter 1: Domain (DomainDesc)
+# Chapter 1: Domain
 
 Imagine you are running multiple applications on a specialized, secure operating system like `jcore`. You wouldn't want Application A to accidentally (or maliciously) mess with Application B's data or code. How does `jcore` keep them completely separate?
 
