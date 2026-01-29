@@ -10,7 +10,7 @@ In `jcore`, the application code generally doesn't clean up memory manually. Thi
 
 ## The Cleaning Crew: What is the Garbage Collector?
 
-The Garbage Collector is an essential subsystem responsible for managing the **object heap** (the main memory storage) allocated to an isolated [Domain (DomainDesc)](01_domain__domaindesc__.md).
+The Garbage Collector is an essential subsystem responsible for managing the **object heap** (the main memory storage) allocated to an isolated [Domain (DomainDesc)](01_domain__domaindesc).
 
 Think of the Domain as a shared workspace floor. Threads are the workers who create many documents and tools (objects). Over time, the floor gets messy. The GC is the cleaning crew that comes in periodically, identifies which items are no longer being used, and clears them away.
 
@@ -50,7 +50,7 @@ The GC process involves starting at these roots and tracing every link until no 
 
 When an application is running, memory allocation is typically handled by calling a function like `gc_allocDataInDomain`.
 
-**Scenario:** A [Thread](02_thread__threaddesc__.md) in Domain 5 tries to create a new, large data object.
+**Scenario:** A [Thread](02_thread__threaddesc) in Domain 5 tries to create a new, large data object.
 
 The GC subsystem checks if there is enough space left in Domain 5's heap.
 
