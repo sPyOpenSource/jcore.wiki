@@ -1,6 +1,6 @@
 # Chapter 4: DomainZero (Kernel Root)
 
-In the previous chapters, we introduced the concept of secure isolation using the [Domain (DomainDesc)](01_domain__domaindesc__.md) and the active workers within them, the [Thread (ThreadDesc)](02_thread__threaddesc__.md). We also learned how these isolated Domains can communicate safely using [Portals / Services (Proxy/DEPDesc)](03_portal___service__proxy_depdesc__.md), where the kernel acts as a secure intermediary.
+In the previous chapters, we introduced the concept of secure isolation using the [Domain (DomainDesc)](01_domain__domaindesc) and the active workers within them, the [Thread (ThreadDesc)](02_thread__threaddesc). We also learned how these isolated Domains can communicate safely using [Portals / Services (Proxy/DEPDesc)](03_portal___service__proxy_depdesc), where the kernel acts as a secure intermediary.
 
 But who is in charge of the kernel? Who manages the Portals? Who starts the entire system?
 
@@ -43,7 +43,7 @@ D1 must talk to the `DomainManager` service, which lives securely inside DomainZ
 
 1.  **D1 sends a request:** D1 sends a secure Portal call to the Domain Manager Proxy object it holds.
 2.  **D0 Kernel Intercepts:** The kernel handles the context switch and secure copying of parameters into DomainZero's memory space.
-3.  **D0 Executes Logic:** A service [Thread](02_thread__threaddesc__.md) inside DomainZero runs the C code function `domainManager_createDomain`.
+3.  **D0 Executes Logic:** A service [Thread](02_thread__threaddesc) inside DomainZero runs the C code function `domainManager_createDomain`.
 4.  **D0 Allocates Resources:** DomainZero uses its privileged access to allocate the descriptor and physical memory for the *new* Domain (D2).
 5.  **D0 Returns Proxy:** DomainZero securely sends back a Proxy object representing D2 to D1.
 
@@ -67,7 +67,7 @@ The C code that runs inside DomainZero to manage core functions like this is hig
 
 ### Initializing the System: `start_domain_zero`
 
-When `jcore` boots, the entire system starts with a single initial [Thread](02_thread__threaddesc__.md) executing the `main` function, which quickly calls `start_domain_zero`.
+When `jcore` boots, the entire system starts with a single initial [Thread](02_thread__threaddesc) executing the `main` function, which quickly calls `start_domain_zero`.
 
 This function is responsible for turning the low-level machine state into the secure, isolated `jcore` environment.
 
@@ -97,7 +97,7 @@ void start_domain_zero()
 }
 ```
 
-The call to `init_zero_from_lib` is crucial, as it registers all the essential, hard-coded system services (like the Naming Service, CPU Manager, etc.) as [Portals](03_portal___service__proxy_depdesc__.md) within DomainZero.
+The call to `init_zero_from_lib` is crucial, as it registers all the essential, hard-coded system services (like the Naming Service, CPU Manager, etc.) as [Portals](03_portal___service__proxy_depdesc) within DomainZero.
 
 ---
 
@@ -159,9 +159,9 @@ DomainZero is the unprivileged root of the `jcore` microkernel. It is the first 
 
 We have now covered the primary entities in the `jcore` environment: Domains, Threads, Portals, and the privileged DomainZero. These active workers and service requests must be managed and coordinated efficiently so all applications get a fair share of the CPU time.
 
-The component responsible for coordinating all these active [Threads](02_thread__threaddesc__.md) across Domain boundaries is the **Scheduler**, which we will explore next.
+The component responsible for coordinating all these active [Threads](02_thread__threaddesc) across Domain boundaries is the **Scheduler**, which we will explore next.
 
-[Next Chapter: Scheduler (SchedDesc)](05_scheduler__scheddesc__.md)
+[Next Chapter: Scheduler (SchedDesc)](05_scheduler__scheddesc)
 
 ---
 
