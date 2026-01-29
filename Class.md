@@ -43,7 +43,7 @@ Here are the most critical pieces of information stored within a `ClassDesc`:
 
 The `map` field is absolutely vital for memory safety. Since the kernel is written in C but manages Java objects, it cannot inherently know which memory slots contain pointers (references) and which contain raw values (like integers or booleans).
 
-The GC map solves this: it is a compact bitmap or array included in the `ClassDesc` that explicitly labels every field in an object instance as either "Data" or "Reference." When the [Garbage Collector (GC)](07_garbage_collector__gc__.md) runs, it consults this map to ensure it only follows valid object pointers, preventing it from crashing by trying to read an integer as a memory address.
+The GC map solves this: it is a compact bitmap or array included in the `ClassDesc` that explicitly labels every field in an object instance as either "Data" or "Reference." When the [Garbage Collector](07_garbage_collector__gc__.md) runs, it consults this map to ensure it only follows valid object pointers, preventing it from crashing by trying to read an integer as a memory address.
 
 ```c
 // src/Headers/code.h (Simplified ClassDesc fields)
