@@ -1,6 +1,6 @@
 # Chapter 5: Scheduler (SchedDesc)
 
-In [Chapter 4: DomainZero (Kernel Root)](04_domainzero__kernel_root), we saw how the core system manager resides in the privileged DomainZero. We also know that we have many active workers, the [Threads (ThreadDesc)](02_thread__threaddesc), spread across many isolated [Domains (DomainDesc)](01_domain__domaindesc).
+In [Chapter 4: DomainZero (Kernel Root)](04_domainzero), we saw how the core system manager resides in the privileged DomainZero. We also know that we have many active workers, the [Threads (ThreadDesc)](02_thread__threaddesc), spread across many isolated [Domains (DomainDesc)](01_domain__domaindesc).
 
 If you have ten applications running, all trying to use the CPU at the same time, who decides which one runs next? What happens if one application gets stuck in an infinite loop?
 
