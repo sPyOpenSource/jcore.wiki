@@ -128,7 +128,7 @@ This instantly makes the CPU adopt Thread B's identity, as if Thread B had been 
 
 The final `ret` (return) instruction is the magic moment. Since the assembly routine pushed Thread B's saved `EIP` onto the CPU stack, executing `ret` forces the CPU to jump to that saved instruction address, and **Thread B starts executing immediately.**
 
-## Internal Workflow Visualization
+## Internal Workflow
 
 Here is the entire process of the context switch orchestrated by the [Scheduler](05_scheduler__scheddesc), mediated by the low-level Assembly code.
 
