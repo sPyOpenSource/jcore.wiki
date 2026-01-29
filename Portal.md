@@ -1,4 +1,4 @@
-# Chapter 3: Portal / Service (Proxy/DEPDesc)
+# Chapter 3: Portal and Service
 
 In [Chapter 1: Domain (DomainDesc)](01_domain), we learned about the **Domain** as a secure, isolated container. In [Chapter 2: Thread (ThreadDesc)](02_thread__threaddesc), we introduced the **Thread**, the active worker inside that container.
 
