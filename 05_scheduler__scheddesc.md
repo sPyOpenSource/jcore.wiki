@@ -1,6 +1,6 @@
 # Chapter 5: Scheduler (SchedDesc)
 
-In [Chapter 4: DomainZero (Kernel Root)](04_domainzero__kernel_root__.md), we saw how the core system manager resides in the privileged DomainZero. We also know that we have many active workers, the [Threads (ThreadDesc)](02_thread__threaddesc__.md), spread across many isolated [Domains (DomainDesc)](01_domain__domaindesc__.md).
+In [Chapter 4: DomainZero (Kernel Root)](04_domainzero__kernel_root), we saw how the core system manager resides in the privileged DomainZero. We also know that we have many active workers, the [Threads (ThreadDesc)](02_thread__threaddesc), spread across many isolated [Domains (DomainDesc)](01_domain__domaindesc).
 
 If you have ten applications running, all trying to use the CPU at the same time, who decides which one runs next? What happens if one application gets stuck in an infinite loop?
 
@@ -30,7 +30,7 @@ The Scheduler must answer two critical questions constantly:
 | **Global** | Domains (`DomainDesc`) | Decides which Domain gets CPU time globally. | Often traditional Round Robin (RR) in C code. |
 | **Local** | Threads (`ThreadDesc`) | Decides which Thread runs *within* the selected Domain. | Pluggable; can be C-based or sophisticated Java code. |
 
-The `SchedDesc` structure within each [Domain (DomainDesc)](01_domain__domaindesc__.md) holds the information needed for this local management.
+The `SchedDesc` structure within each [Domain (DomainDesc)](01_domain__domaindesc) holds the information needed for this local management.
 
 ---
 
@@ -79,7 +79,7 @@ The key steps in the C implementation of the global scheduler focus on saving th
 
 #### Step A: Save State and Notify Local Scheduler
 
-First, the current Thread's CPU registers are saved back into its [ThreadDesc](02_thread__threaddesc__.md) structure using `save_state()`. Then, the global scheduler notifies the local scheduler of the preemption:
+First, the current Thread's CPU registers are saved back into its [ThreadDesc](02_thread__threaddesc) structure using `save_state()`. Then, the global scheduler notifies the local scheduler of the preemption:
 
 ```c
 // src/sched_global_rr.c (Simplified Sched_preempted)
@@ -171,11 +171,11 @@ void Sched_block(u4_t state)
 
 ## Conclusion and Next Steps
 
-The Scheduler (`SchedDesc`) is the coordinating intelligence of `jcore`, responsible for managing CPU time allocation across isolated [Domains (DomainDesc)](01_domain__domaindesc__.md) and their internal [Threads (ThreadDesc)](02_thread__threaddesc__.md). Its two-level structure (Global C-based domain management and pluggable Local Java-based thread management) provides necessary performance and immense flexibility.
+The Scheduler (`SchedDesc`) is the coordinating intelligence of `jcore`, responsible for managing CPU time allocation across isolated [Domains (DomainDesc)](01_domain__domaindesc) and their internal [Threads (ThreadDesc)](02_thread__threaddesc). Its two-level structure (Global C-based domain management and pluggable Local Java-based thread management) provides necessary performance and immense flexibility.
 
 Every time the Scheduler switches from Thread A to Thread B, a complex low-level operation called **Context Switching** must occur to save and restore the complete execution state. This vital, instantaneous operation is the subject of our next chapter.
 
-[Next Chapter: Context Switching](06_context_switching_.md)
+[Next Chapter: Context Switching](06_context_switching)
 
 ---
 
