@@ -40,15 +40,15 @@ flowchart TD
 ## Chapters
 
 1. [Domain (DomainDesc)
-](01_domain__domaindesc__.md)
+](01_domain__domaindesc)
 2. [Thread (ThreadDesc)
-](02_thread__threaddesc__.md)
+](02_thread__threaddesc)
 3. [Portal / Service (Proxy/DEPDesc)
-](03_portal___service__proxy_depdesc__.md)
+](03_portal___service__proxy_depdesc)
 4. [DomainZero (Kernel Root)
-](04_domainzero__kernel_root__.md)
+](04_domainzero__kernel_root)
 5. [Scheduler (SchedDesc)
-](05_scheduler__scheddesc__.md)
+](05_scheduler__scheddesc)
 6. [Context Switching
 ](06_context_switching_.md)
 7. [Garbage Collector (GC)
