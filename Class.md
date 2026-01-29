@@ -36,7 +36,7 @@ Here are the most critical pieces of information stored within a `ClassDesc`:
 | `name` | The full name of the class (e.g., `java/lang/Object`). |
 | `instanceSize` | How many bytes of memory are needed to store one instance of this object. |
 | `vtable` & `vtableSize` | The **Virtual Method Table**—a lookup array used to find the correct method code during dynamic calls. |
-| `map` | The **GC Map**—critical information telling the [Garbage Collector (GC)](07_garbage_collector__gc__.md) where object references are located inside an instance. |
+| `map` | The **GC Map**—critical information telling the [Garbage Collector](07_garbage_collector__gc__.md) where object references are located inside an instance. |
 | `staticFields` | Pointers to the special memory area where global (static) variables live. |
 
 ### Deep Dive: The GC Map
