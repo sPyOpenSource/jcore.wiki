@@ -1,6 +1,6 @@
 # Chapter 2: Thread (ThreadDesc)
 
-In [Chapter 1: Domain (DomainDesc)](01_domain__domaindesc), we established that the **Domain** is the secure container—the isolated apartment building—that holds all the resources (memory, code) for an application.
+In [Chapter 1: Domain (DomainDesc)](01_domain), we established that the **Domain** is the secure container—the isolated apartment building—that holds all the resources (memory, code) for an application.
 
 But an empty apartment, no matter how secure, doesn't do anything. To execute code and perform work, we need active entities inside that container.
 
