@@ -8,7 +8,7 @@ This low-level, critical operation is called **Context Switching**.
 
 ---
 
-## The Instant Handoff: What is Context Switching?
+## What is Context Switching?
 
 Context Switching is the fundamental, lightning-fast mechanism that allows `jcore` (and any operating system) to achieve **multitasking**.
 
