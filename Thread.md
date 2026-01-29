@@ -1,4 +1,4 @@
-# Chapter 2: Thread (ThreadDesc)
+# Chapter 2: Thread
 
 In [Chapter 1: Domain (DomainDesc)](01_domain), we established that the **Domain** is the secure container—the isolated apartment building—that holds all the resources (memory, code) for an application.
 
