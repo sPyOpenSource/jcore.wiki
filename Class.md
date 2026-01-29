@@ -1,4 +1,4 @@
-# Chapter 8: Class / Method Descriptors (ClassDesc/MethodDesc)
+# Chapter 8: Class and Method Descriptors
 
 In our journey so far, we have covered the dynamic elements of `jcore`: the isolated containers ([Domains](01_domain__domaindesc)), the active workers ([Threads](02_thread__threaddesc)), the system manager ([DomainZero](04_domainzero__kernel_root)), and the essential support systems like the [Scheduler](05_scheduler__scheddesc) and the [Garbage Collector (GC)](07_garbage_collector__gc).
 
