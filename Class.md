@@ -99,7 +99,7 @@ typedef struct MethodDesc_s {
 } MethodDesc;
 ```
 
-## Use Case: Dynamic Linking (Patching the Code)
+## Dynamic Linking (Patching the Code)
 
 When a library is first loaded, the compiled machine code often contains gaps where memory addresses or pointers should be. These gaps are called **symbols**.
 
