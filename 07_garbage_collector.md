@@ -1,6 +1,6 @@
 # Chapter 7: Garbage Collector (GC)
 
-In the previous chapter, [Context Switching](06_context_switching_.md), we learned how the CPU rapidly switches between thousands of active [Threads (ThreadDesc)](02_thread__threaddesc__.md), achieving the illusion of simultaneous work.
+In the previous chapter, [Context Switching](06_context_switching), we learned how the CPU rapidly switches between thousands of active [Threads (ThreadDesc)](02_thread__threaddesc), achieving the illusion of simultaneous work.
 
 But those threads are constantly creating temporary data objects (e.g., processing a message, building a string, loading a file). If every thread only used memory and never cleaned up, the system's memory would quickly fill up, leading to an inevitable system crash (memory exhaustion).
 
@@ -20,7 +20,7 @@ The primary goals of the GC are:
 2.  **Preventing Exhaustion:** Ensuring that memory doesn't run out by continually recycling unused space.
 3.  **Preventing Fragmentation:** Keeping the available memory organized so that large objects can still be allocated.
 
-Crucially, in `jcore`, the GC is *local* to its Domain. Domain A's Garbage Collector only cleans Domain A's memory, ensuring that the strict isolation enforced by the [Domain](01_domain__domaindesc__.md) boundary is maintained.
+Crucially, in `jcore`, the GC is *local* to its Domain. Domain A's Garbage Collector only cleans Domain A's memory, ensuring that the strict isolation enforced by the [Domain](01_domain__domaindesc) boundary is maintained.
 
 ## The Core Concept: Reachability
 
@@ -84,7 +84,7 @@ When the `start_gc_thread` function is invoked (usually by the thread that reque
 
 #### 1. Stop the World
 
-Before the GC can safely analyze memory, all other active [Threads (ThreadDesc)](02_thread__threaddesc__.md) within that Domain must be paused to ensure references don't change mid-collection. This is called a "Stop-the-World" event, facilitated by the [Scheduler (SchedDesc)](05_scheduler__scheddesc__.md).
+Before the GC can safely analyze memory, all other active [Threads (ThreadDesc)](02_thread__threaddesc) within that Domain must be paused to ensure references don't change mid-collection. This is called a "Stop-the-World" event, facilitated by the [Scheduler (SchedDesc)](05_scheduler__scheddesc).
 
 #### 2. Tracing and Moving (Collection)
 
@@ -99,7 +99,7 @@ Once the tracing is complete:
 
 *   The original From-Space (now full of old, unreferenced garbage) is discarded and marked as the new empty heap space.
 *   The To-Space (which holds only live objects) becomes the new active heap.
-*   The [Scheduler](05_scheduler__scheddesc__.md) unblocks the application threads, which resume operation.
+*   The [Scheduler](05_scheduler__scheddesc) unblocks the application threads, which resume operation.
 
 This copying method is extremely effective at preventing memory fragmentation because live objects are moved together into a contiguous block of memory.
 
@@ -126,7 +126,7 @@ sequenceDiagram
 
 One of the most powerful features of the `jcore` architecture is that the GC is **pluggable**. This means the kernel doesn't enforce a single GC strategy; instead, it provides an interface, and the Domain can select the best memory management policy for its specific workload.
 
-When a [Domain](01_domain__domaindesc__.md) is initialized (in [Chapter 1](01_domain__domaindesc__.md), we saw the call to `gc_init`), it specifies which implementation it wants to use:
+When a [Domain](01_domain__domaindesc) is initialized (in [Chapter 1](01_domain__domaindesc), we saw the call to `gc_init`), it specifies which implementation it wants to use:
 
 ```c
 // src/Memory/gc.h (Available GC Implementations)
@@ -187,7 +187,7 @@ void gc_chunked_init(DomainDesc * domain, ...)
 
 ### The Root Tracing Mechanism (`walkRootSet`)
 
-Regardless of the GC implementation chosen, the kernel always uses the same mechanism to find the roots: `walkRootSet`. This low-level function iterates through all active [Threads (ThreadDesc)](02_thread__threaddesc__.md) and registered handles in the Domain.
+Regardless of the GC implementation chosen, the kernel always uses the same mechanism to find the roots: `walkRootSet`. This low-level function iterates through all active [Threads (ThreadDesc)](02_thread__threaddesc) and registered handles in the Domain.
 
 Inside the main GC function (`gc_chunked_gc`), after the "Stop the World" phase, the tracing begins by finding objects pointed to by the roots:
 
@@ -228,7 +228,7 @@ We have now covered how memory is managed, how threads run, and how they switch 
 
 In the next chapter, we will explore the descriptors used to define the blueprints of all software entities: **Class and Method Descriptors**.
 
-[Next Chapter: Class / Method Descriptors (ClassDesc/MethodDesc)](08_class___method_descriptors__classdesc_methoddesc__.md)
+[Next Chapter: Class / Method Descriptors (ClassDesc/MethodDesc)](08_class___method_descriptors__classdesc_methoddesc)
 
 ---
 
