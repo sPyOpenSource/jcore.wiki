@@ -172,7 +172,7 @@ Now that we have isolated workers executing code inside their separate domains, 
 
 This secure communication mechanism is provided by **Portals**, which we will cover in the next chapter.
 
-[Next Chapter: Portal / Service (Proxy/DEPDesc)](03_portal___service__proxy_depdesc__.md)
+[Next Chapter: Portal / Service (Proxy/DEPDesc)](03_portal___service__proxy_depdesc)
 
 ---
 
