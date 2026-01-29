@@ -1,4 +1,4 @@
-# Chapter 4: DomainZero (Kernel Root)
+# Chapter 4: DomainZero (Kernel Interface)
 
 In the previous chapters, we introduced the concept of secure isolation using the [Domain (DomainDesc)](01_domain__domaindesc) and the active workers within them, the [Thread (ThreadDesc)](02_thread__threaddesc). We also learned how these isolated Domains can communicate safely using [Portals / Services (Proxy/DEPDesc)](03_portal___service__proxy_depdesc), where the kernel acts as a secure intermediary.
 
