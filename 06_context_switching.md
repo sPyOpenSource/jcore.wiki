@@ -1,6 +1,6 @@
 # Chapter 6: Context Switching
 
-In the last chapter, [Scheduler (SchedDesc)](05_scheduler__scheddesc__.md), we learned that the Scheduler is the traffic controller that decides when a [Thread (ThreadDesc)](02_thread__threaddesc__.md)'s time is up and which Thread should run next.
+In the last chapter, [Scheduler (SchedDesc)](05_scheduler__scheddesc), we learned that the Scheduler is the traffic controller that decides when a [Thread (ThreadDesc)](02_thread__threaddesc)'s time is up and which Thread should run next.
 
 But how does the system *actually* make that switch? If Thread A is currently running on the CPU, how can we instantly pause it, save its place, and immediately start Thread B running exactly where it left off, all in less than a blink of an eye?
 
@@ -24,7 +24,7 @@ In computing terms, the "Context" is the complete snapshot of the CPU's state—
 
 ### The Context Descriptor (`ContextDesc`)
 
-We saw the `ContextDesc` briefly in [Chapter 2: Thread (ThreadDesc)](02_thread__threaddesc__.md). It is a simple array that holds the values of all vital CPU components needed to resume the thread.
+We saw the `ContextDesc` briefly in [Chapter 2: Thread (ThreadDesc)](02_thread__threaddesc). It is a simple array that holds the values of all vital CPU components needed to resume the thread.
 
 | Register (CPU Component) | `ContextDesc` Offset | Purpose in Switch |
 | :--- | :--- | :--- |
@@ -51,7 +51,7 @@ typedef unsigned long ContextDesc[14];
 
 ## Use Case: Switching from Thread A to Thread B
 
-A Context Switch happens every time the [Scheduler](05_scheduler__scheddesc__.md) makes a decision to stop the current thread and start a new one.
+A Context Switch happens every time the [Scheduler](05_scheduler__scheddesc) makes a decision to stop the current thread and start a new one.
 
 Let's trace what happens when the kernel switches from `Thread A` to `Thread B`. The core function responsible for this exact save-and-restore process is `internal_switch_to`.
 
@@ -130,7 +130,7 @@ The final `ret` (return) instruction is the magic moment. Since the assembly rou
 
 ## Internal Workflow Visualization
 
-Here is the entire process of the context switch orchestrated by the [Scheduler](05_scheduler__scheddesc__.md), mediated by the low-level Assembly code.
+Here is the entire process of the context switch orchestrated by the [Scheduler](05_scheduler__scheddesc), mediated by the low-level Assembly code.
 
 ```mermaid
 sequenceDiagram
@@ -177,13 +177,13 @@ The `destroy_switch_to` routine skips the entire Save block (Step 1) and jumps s
 
 ## Conclusion and Next Steps
 
-Context Switching is the low-level, invisible magic that enables `jcore`'s multitasking. It is implemented in highly optimized Assembly language routines that instantly save the CPU state into a `ContextDesc` array and restore the state of the next [Thread](02_thread__threaddesc__.md) to run. This seamless handoff, driven by the [Scheduler](05_scheduler__scheddesc__.md), ensures system responsiveness and concurrency across all isolated [Domains](01_domain__domaindesc__.md).
+Context Switching is the low-level, invisible magic that enables `jcore`'s multitasking. It is implemented in highly optimized Assembly language routines that instantly save the CPU state into a `ContextDesc` array and restore the state of the next [Thread](02_thread__threaddesc) to run. This seamless handoff, driven by the [Scheduler](05_scheduler__scheddesc), ensures system responsiveness and concurrency across all isolated [Domains](01_domain__domaindesc).
 
 We have now covered how code runs, how it's managed, and how it switches. The next major topic addresses the system's memory resources. When threads create many temporary objects, who cleans up the resulting memory mess?
 
 In the next chapter, we will introduce the component responsible for automatic memory management: the **Garbage Collector**.
 
-[Next Chapter: Garbage Collector (GC)](07_garbage_collector__gc__.md)
+[Next Chapter: Garbage Collector (GC)](07_garbage_collector)
 
 ---
 
