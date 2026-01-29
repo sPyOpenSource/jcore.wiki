@@ -20,7 +20,7 @@ A Domain isn't just an empty box; it contains all the resources an application n
 | :--- | :--- | :--- |
 | **Memory (Heap)** | The storage space | Where the application stores its data objects. Managed by the internal Garbage Collector (`gc` field in `DomainDesc`). |
 | **Code (Libraries)** | The blueprints and instructions | The executable binaries (`.class` files, libraries) that the application runs. Stored in fields like `libs` and the `code` arrays. |
-| **Workers (Threads)** | The residents/employees | The active processes executing the application's code. These are covered in detail in the next chapter: [Thread (ThreadDesc)](02_thread__threaddesc__.md). |
+| **Workers (Threads)** | The residents/employees | The active processes executing the application's code. These are covered in detail in the next chapter: [Thread (ThreadDesc)](02_thread__threaddesc). |
 | **Services** | Utilities/connections | Ways to interact with the outside world, provided via Portals. |
 
 The `DomainDesc` structure holds all these pointers and status variables together, ensuring that Domain A has its own distinct resources completely separate from Domain B.
