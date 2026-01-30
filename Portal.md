@@ -1,6 +1,6 @@
 # Chapter 3: Portal and Service
 
-In [Chapter 1: Domain (DomainDesc)](01_domain), we learned about the **Domain** as a secure, isolated container. In [Chapter 2: Thread (ThreadDesc)](02_thread__threaddesc), we introduced the **Thread**, the active worker inside that container.
+In [Chapter 1: Domain (DomainDesc)](Domains), we learned about the **Domain** as a secure, isolated container. In [Chapter 2: Thread (ThreadDesc)](Threads), we introduced the **Thread**, the active worker inside that container.
 
 Now we face a crucial problem: If Domains are perfectly isolated, how does an application running in **Domain A** ask for help or use a system function provided by a powerful Domain like [DomainZero (Kernel Root)](04_domainzero__kernel_root)?
 
@@ -172,7 +172,7 @@ The Portal / Service mechanism is `jcore`'s solution for secure, isolated commun
 
 This system relies fundamentally on a highly privileged component that runs all the core system functions and orchestrates these handoffs. This privileged entity is the focus of our next chapter: [DomainZero (Kernel Root)](04_domainzero__kernel_root).
 
-[Next Chapter: DomainZero (Kernel Root)](04_domainzero__kernel_root)
+[Next Chapter: DomainZero (Kernel Root)](04_domainzero)
 
 ---
 
