@@ -1,6 +1,6 @@
 # Chapter 6: Context Switching
 
-In the last chapter, [Scheduler (SchedDesc)](05_scheduler__scheddesc), we learned that the Scheduler is the traffic controller that decides when a [Thread (ThreadDesc)](02_thread__threaddesc)'s time is up and which Thread should run next.
+In the last chapter, [Scheduler (SchedDesc)](Scheduler), we learned that the Scheduler is the traffic controller that decides when a [Thread (ThreadDesc)](Threads)'s time is up and which Thread should run next.
 
 But how does the system *actually* make that switch? If Thread A is currently running on the CPU, how can we instantly pause it, save its place, and immediately start Thread B running exactly where it left off, all in less than a blink of an eye?
 
@@ -183,7 +183,7 @@ We have now covered how code runs, how it's managed, and how it switches. The ne
 
 In the next chapter, we will introduce the component responsible for automatic memory management: the **Garbage Collector**.
 
-[Next Chapter: Garbage Collector (GC)](07_garbage_collector)
+[Next Chapter: Garbage Collector (GC)](Garbage-Collector)
 
 ---
 
