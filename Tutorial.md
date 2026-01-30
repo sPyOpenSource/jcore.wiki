@@ -42,19 +42,19 @@ flowchart TD
 1. [Domain (DomainDesc)
 ](01_domain__domaindesc)
 2. [Thread (ThreadDesc)
-](02_thread__threaddesc)
+](Threads)
 3. [Portal / Service (Proxy/DEPDesc)
-](03_portal___service__proxy_depdesc)
+](Portal)
 4. [DomainZero (Kernel Root)
 ](04_domainzero__kernel_root)
 5. [Scheduler (SchedDesc)
-](05_scheduler__scheddesc)
+](Scheduler)
 6. [Context Switching
-](06_context_switching_.md)
+](Context-Switching)
 7. [Garbage Collector (GC)
-](07_garbage_collector__gc__.md)
+](Garbage-Collector)
 8. [Class / Method Descriptors (ClassDesc/MethodDesc)
-](08_class___method_descriptors__classdesc_methoddesc__.md)
+](Classes)
 
 ---
 
