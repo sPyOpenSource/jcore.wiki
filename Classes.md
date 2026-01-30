@@ -1,6 +1,6 @@
 # Chapter 8: Class and Method Descriptors
 
-In our journey so far, we have covered the dynamic elements of `jcore`: the isolated containers ([Domains](01_domain__domaindesc)), the active workers ([Threads](02_thread__threaddesc)), the system manager ([DomainZero](04_domainzero__kernel_root)), and the essential support systems like the [Scheduler](05_scheduler__scheddesc) and the [Garbage Collector](07_garbage_collector__gc).
+In our journey so far, we have covered the dynamic elements of `jcore`: the isolated containers ([Domains](Domains)), the active workers ([Threads](Threads)), the system manager ([DomainZero](04_domainzero__kernel_root)), and the essential support systems like the [Scheduler](Scheduler) and the [Garbage Collector](Garbage-Collector).
 
 These active components execute code and manipulate data, but they must know the rules. Where does the kernel store the fundamental knowledge about *what* an application is composed of?
 
@@ -164,7 +164,7 @@ Once the `ClassDesc` and `MethodDesc` are linked and ready, the application's [T
 
 ## Conclusion
 
-Class (`ClassDesc`) and Method (`MethodDesc`) Descriptors are the metadata bedrock of the entire `jcore` environment. They provide the kernel with the necessary blueprints to manage the structural layout of data (object size, field offsets, GC maps) and the precise location of executable code (the `MethodDesc.code` pointer). By separating the definition (the Descriptor) from the running code (the [Thread](02_thread__threaddesc__.md) and memory), `jcore` achieves the necessary flexibility for dynamic linking and sophisticated memory management.
+Class (`ClassDesc`) and Method (`MethodDesc`) Descriptors are the metadata bedrock of the entire `jcore` environment. They provide the kernel with the necessary blueprints to manage the structural layout of data (object size, field offsets, GC maps) and the precise location of executable code (the `MethodDesc.code` pointer). By separating the definition (the Descriptor) from the running code (the [Thread](Threads) and memory), `jcore` achieves the necessary flexibility for dynamic linking and sophisticated memory management.
 
 With this chapter, we have completed our overview of the core components of the `jcore` microkernel environment—from isolation boundaries and active workers to the execution and structural blueprints of the code itself.
 
