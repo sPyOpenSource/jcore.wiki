@@ -1,6 +1,6 @@
 # Chapter 2: Thread
 
-In [Chapter 1: Domain (DomainDesc)](01_domain), we established that the **Domain** is the secure container—the isolated apartment building—that holds all the resources (memory, code) for an application.
+In [Chapter 1: Domain (DomainDesc)](Domains), we established that the **Domain** is the secure container—the isolated apartment building—that holds all the resources (memory, code) for an application.
 
 But an empty apartment, no matter how secure, doesn't do anything. To execute code and perform work, we need active entities inside that container.
 
@@ -172,7 +172,7 @@ Now that we have isolated workers executing code inside their separate domains, 
 
 This secure communication mechanism is provided by **Portals**, which we will cover in the next chapter.
 
-[Next Chapter: Portal / Service (Proxy/DEPDesc)](03_portal___service__proxy_depdesc)
+[Next Chapter: Portal / Service (Proxy/DEPDesc)](Portal)
 
 ---
 
