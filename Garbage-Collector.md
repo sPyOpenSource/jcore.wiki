@@ -1,6 +1,6 @@
 # Chapter 7: Garbage Collector (GC)
 
-In the previous chapter, [Context Switching](06_context_switching), we learned how the CPU rapidly switches between thousands of active [Threads (ThreadDesc)](02_thread__threaddesc), achieving the illusion of simultaneous work.
+In the previous chapter, [Context Switching](Context-Switching), we learned how the CPU rapidly switches between thousands of active [Threads (ThreadDesc)](Threads), achieving the illusion of simultaneous work.
 
 But those threads are constantly creating temporary data objects (e.g., processing a message, building a string, loading a file). If every thread only used memory and never cleaned up, the system's memory would quickly fill up, leading to an inevitable system crash (memory exhaustion).
 
@@ -228,7 +228,7 @@ We have now covered how memory is managed, how threads run, and how they switch 
 
 In the next chapter, we will explore the descriptors used to define the blueprints of all software entities: **Class and Method Descriptors**.
 
-[Next Chapter: Class / Method Descriptors (ClassDesc/MethodDesc)](08_class___method_descriptors__classdesc_methoddesc)
+[Next Chapter: Class / Method Descriptors (ClassDesc/MethodDesc)](Classes)
 
 ---
 
