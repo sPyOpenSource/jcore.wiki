@@ -172,7 +172,7 @@ The Portal / Service mechanism is `jcore`'s solution for secure, isolated commun
 
 This system relies fundamentally on a highly privileged component that runs all the core system functions and orchestrates these handoffs. This privileged entity is the focus of our next chapter: [DomainZero (Kernel Root)](04_domainzero__kernel_root).
 
-[Next Chapter: DomainZero (Kernel Root)](04_domainzero)
+[Next Chapter: DomainZero (Kernel Root)](Java-Interface)
 
 ---
 
