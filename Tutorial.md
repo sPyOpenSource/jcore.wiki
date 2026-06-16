@@ -46,7 +46,7 @@ flowchart TD
 3. [Portal / Service (Proxy/DEPDesc)
 ](Portal)
 4. [DomainZero (Kernel Root)
-](04_domainzero__kernel_root)
+](Java-Interface)
 5. [Scheduler (SchedDesc)
 ](Scheduler)
 6. [Context Switching
