@@ -54,7 +54,7 @@ flowchart TD
 7. [Garbage Collector (GC)
 ](Garbage-Collector)
 8. [Class / Method Descriptors (ClassDesc/MethodDesc)
-](Classes)
+](Java-Classes)
 
 ---
 
