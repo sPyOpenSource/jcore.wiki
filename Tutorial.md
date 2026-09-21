@@ -53,7 +53,7 @@ flowchart TD
 ](Context-Switching)
 7. [Garbage Collector (GC)
 ](Garbage-Collector)
-8. [Class / Method Descriptors (ClassDesc/MethodDesc)
+8. [Class / Method Descriptors
 ](Java-Classes)
 
 ---
