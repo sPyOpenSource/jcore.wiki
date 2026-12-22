@@ -2,7 +2,7 @@
 
 Run following command to get the source code:
 
-`git clone git@github.com:sPyOpenSource/jcore.git --recursive`
+`git clone https://github.com/sPyOpenSource/jcore.git --recursive`
 
 It requires [Java bytecode](https://en.wikipedia.org/wiki/Java_bytecode) [compiler](https://github.com/sPyOpenSource/compiler).
 
