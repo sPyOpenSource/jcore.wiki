@@ -14,7 +14,7 @@ Run following command to clean the old build:
 
 You are required to have [Java bytecode](https://en.wikipedia.org/wiki/Java_bytecode) [compiler](https://github.com/sPyOpenSource/compiler).
 
-Test in qemu:
+Test in [qemu](https://www.qemu.org/):
 
 `make run`
 
