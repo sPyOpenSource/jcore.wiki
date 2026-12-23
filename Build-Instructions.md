@@ -8,6 +8,7 @@ Run following command to compile requires clang:
 
 `make`
 
+It produce a kernel: jxcore.
 Run following command to clean the old build:
 
 `make clean`
