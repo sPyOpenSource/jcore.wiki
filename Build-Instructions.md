@@ -13,7 +13,7 @@ Run following command to clean the old build:
 
 `make clean`
 
-You are required to have [Java bytecode](https://en.wikipedia.org/wiki/Java_bytecode) [compiler](https://github.com/sPyOpenSource/compiler) to produce code.zip. You have to put both file on the root of your booting media. The kernel used [multiboot](https://wiki.osdev.org/Multiboot) version 2.
+You are required to have [Java bytecode](https://en.wikipedia.org/wiki/Java_bytecode) [compiler](https://github.com/sPyOpenSource/compiler) to produce module code.zip. You have to put both file on the root of your booting media. The kernel used [multiboot](https://wiki.osdev.org/Multiboot) version 2.
 
 Test in [qemu](https://www.qemu.org/):
 
