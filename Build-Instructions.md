@@ -4,7 +4,7 @@ Run following command to get the source code:
 
 `git clone https://github.com/sPyOpenSource/jcore.git --recursive`
 
-Run following command to compile requires clang:
+Run following command to compile requires [clang](https://clang.llvm.org):
 
 `make`
 
